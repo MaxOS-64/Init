@@ -70,8 +70,6 @@ extern "C" void _start(int argc, char* argv[]) {
     directory_entries(services_dir, entries, services_size);
     iterate_entries(entries, services_size, start_serivce);
 
-    // Handoff to user login
-
     // Don't be scheduled again, but cant kms as that would kill child processes and thus core servers
     while (true)
         sleep(UINT32_MAX);
