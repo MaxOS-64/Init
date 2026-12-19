@@ -4,6 +4,8 @@
  *
  * @date 10th December 2025
  * @author Max Tyson
+ *
+ * @todo boot is quite slow (prob portio fs)
  */
 
 #include <cstdint>
